@@ -1,12 +1,15 @@
-<h1 align="center">Bruno Cruz</h1>
-
 <p align="center">
-  Desenvolvedor de Software Full Stack &nbsp;·&nbsp; Engenharia de Software, PUC-Campinas &nbsp;·&nbsp; Campinas, SP
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:3b82f6&height=170&section=header&text=Bruno%20Cruz&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Desenvolvedor%20de%20Software%20Full%20Stack&descAlignY=60&descSize=16" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/brunoariasalvescruz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/brunoccruzz?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositórios"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=Sistemas+web%2C+APIs+e+integra%C3%A7%C3%B5es;IA+aplicada%3A+LLMs+e+RAG;Engenharia+de+Software+%40+PUC-Campinas" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/brunoariasalvescruz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/brunoccruzz?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"/></a>
+  <img src="https://img.shields.io/badge/Campinas%2C%20SP-1e293b?style=for-the-badge&logo=googlemaps&logoColor=3B82F6" alt="Campinas, SP"/>
 </p>
 
 ---
@@ -60,11 +63,28 @@ Suporte aos usuários do Areco ERP.
 
 ### Tecnologias
 
-**Linguagens:** TypeScript, JavaScript, Python, Java, Kotlin, C++, SQL<br/>
-**Front-end:** React, Next.js, Tailwind CSS, HTML, CSS<br/>
-**Back-end e dados:** Node.js, PostgreSQL, Supabase, MySQL, SQLite, Microsoft SQL Server<br/>
-**Mobile, cloud e DevOps:** Android, Firebase, Docker, Linux, Git<br/>
-**IA:** LLMs, RAG, Prompt Engineering, OpenCV
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,python,java,kotlin&theme=dark" alt="Linguagens e frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,sqlite,firebase,docker,linux,git,androidstudio&theme=dark" alt="Dados e DevOps"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-6D28D9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+</p>
+
+---
+
+### Estatísticas
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brunoccruzz&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brunoccruzz&theme=github_dark"/>
+</p>
 
 ---
 
@@ -72,3 +92,7 @@ Suporte aos usuários do Areco ERP.
 
 - Colocar o ERP para casa de shows em produção
 - Aprofundar conhecimentos em arquitetura de software, IA aplicada e DevOps
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0d1117&height=90&section=footer" width="100%"/>
+</p>
