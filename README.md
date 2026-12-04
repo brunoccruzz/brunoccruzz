@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:3b82f6&height=170&section=header&text=Bruno%20Cruz&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Desenvolvedor%20de%20Software%20Full%20Stack&descAlignY=60&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=170&section=header&text=Bruno%20Cruz&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Desenvolvedor%20de%20Software%20Full%20Stack&descAlignY=60&descSize=16" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=Sistemas+web%2C+APIs+e+integra%C3%A7%C3%B5es;IA+aplicada%3A+LLMs+e+RAG;Engenharia+de+Software+%40+PUC-Campinas" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=C9D1D9&center=true&vCenter=true&width=560&lines=Sistemas+web%2C+APIs+e+integra%C3%A7%C3%B5es;IA+aplicada%3A+LLMs+e+RAG;Engenharia+de+Software+%40+PUC-Campinas" alt="Typing SVG"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brunoariasalvescruz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/brunoccruzz?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"/></a>
-  <img src="https://img.shields.io/badge/Campinas%2C%20SP-1e293b?style=for-the-badge&logo=googlemaps&logoColor=3B82F6" alt="Campinas, SP"/>
+  <img src="https://img.shields.io/badge/Campinas%2C%20SP-1e293b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Campinas, SP"/>
 </p>
 
 ---
@@ -94,5 +94,5 @@ Suporte aos usuários do Areco ERP.
 - Aprofundar conhecimentos em arquitetura de software, IA aplicada e DevOps
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0d1117&height=90&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,50:161b22,100:0d1117&height=90&section=footer" width="100%"/>
 </p>
